@@ -107,9 +107,16 @@ window.LIVING_ARCHIVE = {
       date: "13 Nov 2026",
       slug: "week-12",
       summary: "Work in progress of Prototype 02.",
-      cover: "media/weeks/week-11/cover.png"
+      cover: "media/weeks/week-12/cover.png"
     },
 
-
+    {
+      week: 13,
+      title: "Prototype 02 Presentation",
+      date: "20 Nov 2026",
+      slug: "week-13",
+      summary: "Prototype 02 presentations and critique.",
+      cover: "media/weeks/week-13/cover.png"
+    },
   ]
 };
