@@ -118,5 +118,23 @@ window.LIVING_ARCHIVE = {
       summary: "Prototype 02 presentations and critique.",
       cover: "media/weeks/week-13/cover.png"
     },
+
+    {
+      week: 14,
+      title: "Fall Break!!!",
+      date: "27 Nov 2026",
+      slug: "week-14",
+      summary: "Fall Break & Happy Thanksgiving!",
+      cover: "media/weeks/week-13/cover.png"
+    },
+
+    {
+      week: 15,
+      title: "Thesis Proposal Draft",
+      date: "27 Nov 2026",
+      slug: "week-15",
+      summary: "Present thesis proposal draft.",
+      cover: "media/weeks/week-13/cover.png"
+    },
   ]
 };
