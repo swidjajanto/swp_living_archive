@@ -121,7 +121,7 @@ window.LIVING_ARCHIVE = {
 
     {
       week: 14,
-      title: "Fall Break!!!",
+      title: "Fall Break!",
       date: "27 Nov 2026",
       slug: "week-14",
       summary: "Fall Break & Happy Thanksgiving!",
@@ -134,6 +134,15 @@ window.LIVING_ARCHIVE = {
       date: "27 Nov 2026",
       slug: "week-15",
       summary: "Present thesis proposal draft.",
+      cover: "media/weeks/week-13/cover.png"
+    },
+
+    {
+      week: 16,
+      title: "Thesis Proposal Presentation",
+      date: "11 Dec 2026",
+      slug: "week-16",
+      summary: "Thesis Proposal presentations and critique.",
       cover: "media/weeks/week-13/cover.png"
     },
   ]
