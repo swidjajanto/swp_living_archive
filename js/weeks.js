@@ -125,7 +125,7 @@ window.LIVING_ARCHIVE = {
       date: "27 Nov 2026",
       slug: "week-14",
       summary: "Fall Break & Happy Thanksgiving!",
-      cover: "media/weeks/week-13/cover.png"
+      cover: "media/weeks/week-16/cover14.png"
     },
 
     {
@@ -134,7 +134,7 @@ window.LIVING_ARCHIVE = {
       date: "27 Nov 2026",
       slug: "week-15",
       summary: "Present thesis proposal draft.",
-      cover: "media/weeks/week-13/cover.png"
+      cover: "media/weeks/week-16/cover15.png"
     },
 
     {
@@ -143,7 +143,7 @@ window.LIVING_ARCHIVE = {
       date: "11 Dec 2026",
       slug: "week-16",
       summary: "Thesis Proposal presentations and critique.",
-      cover: "media/weeks/week-13/cover.png"
+      cover: "media/weeks/week-16/cover16.png"
     },
   ]
 };
