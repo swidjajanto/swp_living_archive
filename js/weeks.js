@@ -131,7 +131,7 @@ window.LIVING_ARCHIVE = {
     {
       week: 15,
       title: "Thesis Proposal Draft",
-      date: "27 Nov 2026",
+      date: "4 Dec 2026",
       slug: "week-15",
       summary: "Present thesis proposal draft.",
       cover: "media/weeks/week-16/cover15.png"
